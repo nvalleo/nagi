@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="status: pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-lightgrey">
+  <img alt="status: alpha" src="https://img.shields.io/badge/status-alpha-lightgrey">
   <img alt="platform: macOS" src="https://img.shields.io/badge/platform-macOS-black">
   <img alt="license: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-blue">
 </p>
@@ -85,10 +85,9 @@ curl -fsSL https://github.com/nv-leo/nagi/releases/latest/download/install-nagi.
 の「Prebuilt download」節に用意しています。
 
 以前の`.dmg`ベースのインストーラーから移行した理由もそこにあります。
-要約すると、`nagi`は pre-alpha で未署名・未公証です（有償の Apple
-Developer ID がまだないため）。この組み合わせでは`.dmg`は結局
-Terminal 操作なしには開けないと判明し、ワンライナーの方が誠実な形
-だと判断しました。
+要約すると、`nagi`は未署名・未公証です（有償の Apple Developer ID が
+まだないため）。この組み合わせでは`.dmg`は結局 Terminal 操作なしには
+開けないと判明し、ワンライナーの方が誠実な形だと判断しました。
 
 </details>
 

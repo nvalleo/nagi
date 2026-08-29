@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="status: pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-lightgrey">
+  <img alt="status: alpha" src="https://img.shields.io/badge/status-alpha-lightgrey">
   <img alt="platform: macOS" src="https://img.shields.io/badge/platform-macOS-black">
   <img alt="license: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-blue">
 </p>
@@ -85,10 +85,10 @@ before piping it into a shell, so `app/README.md`'s "Prebuilt download"
 section has the download-then-read-then-run alternative.
 
 It also replaced an earlier `.dmg`-based installer. Short version:
-`nagi` is pre-alpha and unsigned/unnotarized — no paid Apple Developer
-ID yet — and it turns out that combination makes a `.dmg` fundamentally
-unable to open without a Terminal detour anyway, so the one-liner is
-the more honest shape.
+`nagi` is unsigned/unnotarized — no paid Apple Developer ID yet — and
+it turns out that combination makes a `.dmg` fundamentally unable to
+open without a Terminal detour anyway, so the one-liner is the more
+honest shape.
 
 </details>
 
